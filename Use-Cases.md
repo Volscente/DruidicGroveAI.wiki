@@ -26,3 +26,19 @@ The goal of this initiative is to automatically categorize answers on Stack Over
 ## Proposed Solution
 ### Definition
 ### Technical Metrics
+
+## Data Sources
+### Input
+### Output
+
+## Developments
+### v.1.0.x
+**Start Date:**
+**End Date:**
+**Used Technologies:**
+**Goal:**
+**Training Dataset:**
+**Date Preparation:**
+**Model Training:**
+**Model Evaluation:**
+**Model Serving:**
