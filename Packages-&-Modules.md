@@ -1,3 +1,4 @@
+```
 druidicgroveai/
 ├── src/
 │   ├── common/
@@ -24,3 +25,4 @@ druidicgroveai/
 ├── pyproject.toml
 ├── README.md
 └── requirements.txt
+```
